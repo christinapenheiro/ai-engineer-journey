@@ -1,0 +1,56 @@
+[
+  {
+    "title": "AI Engineer",
+    "company": "Nova",
+    "salary": 95000,
+    "remote": true,
+    "skills": [
+      "python",
+      "fastapi",
+      "rag"
+    ]
+  },
+  {
+    "title": "Email Support Agent",
+    "company": "Mailly",
+    "salary": 30000,
+    "remote": true,
+    "skills": [
+      "english",
+      "crm"
+    ]
+  },
+  {
+    "title": "ML Engineer",
+    "company": "Orbit",
+    "salary": 110000,
+    "remote": false,
+    "skills": [
+      "python",
+      "pytorch",
+      "sql"
+    ]
+  },
+  {
+    "title": "LLM Application Developer",
+    "company": "Nova",
+    "salary": 85000,
+    "remote": true,
+    "skills": [
+      "python",
+      "langgraph",
+      "rag",
+      "docker"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "Pixel",
+    "salary": 60000,
+    "remote": true,
+    "skills": [
+      "react",
+      "typescript"
+    ]
+  }
+]

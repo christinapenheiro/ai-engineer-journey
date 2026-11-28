@@ -1,0 +1,6 @@
+title,company,salary,remote,skills
+AI Engineer,Nova,95000,True,python;fastapi;rag
+Email Support Agent,Mailly,30000,True,english;crm
+ML Engineer,Orbit,110000,False,python;pytorch;sql
+LLM Application Developer,Nova,85000,True,python;langgraph;rag;docker
+Frontend Developer,Pixel,60000,True,react;typescript
